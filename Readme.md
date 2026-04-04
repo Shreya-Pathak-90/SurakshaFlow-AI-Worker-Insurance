@@ -1,7 +1,5 @@
 SurakshaFlow – AI-Powered Worker Protection System
 
-Try it out link : https://risk-guard-ai--pshreya906.replit.app
-Demo Video Link : Coming Soon
 
 SurakshaFlow is an AI-driven insurance platform designed to protect gig workers and daily wage earners from unexpected income loss caused by environmental and situational risks. Millions of workers today face sudden income disruptions due to factors such as adverse weather conditions like heavy rainfall and floods, unsafe working zones, and health or accident-related issues. Traditional insurance systems fail to support this segment effectively as they are rigid in structure, slow in processing claims, and often not affordable or easily accessible.
 
